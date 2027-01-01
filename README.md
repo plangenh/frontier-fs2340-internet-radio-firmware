@@ -41,6 +41,7 @@ Recovery has been reported successful on the affected unit. The next milestones 
 - [Container and loader](docs/container.md)
 - [Boot prefix, application loader and USB recovery](docs/bootloader.md)
 - [USB recovery entry and connection status](docs/usb-recovery.md)
+- [Kenwood CR-ST100S: second-device data point (-0082)](docs/kenwood-cr-st100s.md)
 - [Boot checks, recovered runtime helpers and Welcome image](docs/boot-validation-and-splash.md)
 - [Command-aligned partition repair](docs/loader-partition.md)
 - [Second structural loader checker](docs/independent-loader-check.md)
